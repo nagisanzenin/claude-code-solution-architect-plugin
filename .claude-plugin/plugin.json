@@ -1,0 +1,10 @@
+{
+  "name": "solution-architect",
+  "description": "Full architecture pipeline for SaaS: requirements analysis, system design, tech stack selection, API contracts, data models, and production-ready project scaffolding for AWS/GCP/Azure",
+  "version": "1.0.0",
+  "author": {
+    "name": "nagisanzenin"
+  },
+  "license": "MIT",
+  "keywords": ["architecture", "saas", "microservices", "system-design", "multi-cloud", "terraform", "api-design", "production-grade"]
+}
