@@ -7,7 +7,7 @@ description: Use when designing system architecture for SaaS products, microserv
 
 ## Overview
 
-Full architecture pipeline: from business requirements to a scaffolded, production-ready codebase. Generates a `SolutionArchitect-Suite/` folder in the project root containing architecture decisions, system diagrams, API contracts, data models, and project scaffolding.
+Full architecture pipeline: from business requirements to a scaffolded, production-ready codebase. Generates a `Claude-Production-Grade-Suite/solution-architect/` folder in the project root containing architecture decisions, system diagrams, API contracts, data models, and project scaffolding.
 
 ## When to Use
 
@@ -57,7 +57,7 @@ Use AskUserQuestion to gather (batch into 2-3 calls max):
 
 ## Phase 2: Architecture Design
 
-Generate architecture documents in `SolutionArchitect-Suite/docs/`:
+Generate architecture documents in `Claude-Production-Grade-Suite/solution-architect/docs/`:
 
 ### architecture-decision-records/
 One ADR per major decision using this template:
@@ -97,7 +97,7 @@ Apply and document these production patterns:
 
 ## Phase 3: Tech Stack Selection
 
-Generate `SolutionArchitect-Suite/docs/tech-stack.md`:
+Generate `Claude-Production-Grade-Suite/solution-architect/docs/tech-stack.md`:
 
 | Layer | Selection | Rationale |
 |-------|-----------|-----------|
@@ -116,7 +116,7 @@ Selection criteria: production maturity, multi-cloud portability, team expertise
 
 ## Phase 4: API Contract Design
 
-Generate `SolutionArchitect-Suite/api/`:
+Generate `Claude-Production-Grade-Suite/solution-architect/api/`:
 
 - **OpenAPI 3.1 specs** for REST APIs — complete with request/response schemas, auth, error codes
 - **gRPC proto files** if inter-service communication is gRPC
@@ -132,7 +132,7 @@ Standards enforced:
 
 ## Phase 5: Data Model Design
 
-Generate `SolutionArchitect-Suite/schemas/`:
+Generate `Claude-Production-Grade-Suite/solution-architect/schemas/`:
 
 - **ERD diagrams** in Mermaid
 - **SQL migration files** (numbered, idempotent)
@@ -149,7 +149,7 @@ Standards enforced:
 
 ## Phase 6: Project Scaffolding
 
-Generate `SolutionArchitect-Suite/scaffold/`:
+Generate `Claude-Production-Grade-Suite/solution-architect/scaffold/`:
 
 ```
 scaffold/
@@ -179,7 +179,7 @@ Each service includes:
 ## Suite Output Structure
 
 ```
-SolutionArchitect-Suite/
+Claude-Production-Grade-Suite/solution-architect/
 ├── docs/
 │   ├── architecture-decision-records/
 │   │   ├── ADR-001-architecture-pattern.md
